@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TodoColor</string>
+    <string name="widget_desc">Google ToDo のタスク一覧</string>
+</resources>

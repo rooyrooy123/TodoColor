@@ -14,4 +14,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "TodoColor"
-include(":app")
+include(":shared", ":android", ":desktop")
